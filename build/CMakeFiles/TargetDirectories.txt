@@ -1,0 +1,3 @@
+/home/bobo/MYMUDUO/build/CMakeFiles/mymuduo.dir
+/home/bobo/MYMUDUO/build/CMakeFiles/edit_cache.dir
+/home/bobo/MYMUDUO/build/CMakeFiles/rebuild_cache.dir
